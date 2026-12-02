@@ -26,7 +26,8 @@ The "Recipes" in the Granite Snack Cookbook showcase the essential capabilities 
    <a target="_blank" href="https://colab.research.google.com/github/ibm-granite-community/granite-snack-cookbook/blob/main/recipes/Contract-Analysis/Granite_Recipes_Contracts_Analysis.ipynb">
    <img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab"/>
    </a>
-
+   <br/>
+[Equibles](https://equibles.com): stock market data API
 ### Compound Systems
 
 1. [RAG](/recipes/RAG/RAG_with_Langchain.ipynb)
